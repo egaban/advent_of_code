@@ -1,0 +1,9 @@
+# CMake build directories
+build/
+build-*/
+
+# Real Advent of Code inputs (keep examples/ tracked)
+*/inputs/
+
+# macOS
+.DS_Store
