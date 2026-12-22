@@ -69,6 +69,9 @@ static inline char *ReadInput(int argc, char **argv) {
   }
 
   auto read = fread(buffer, 1, size, fp);
+  if (read > 0 && buffer[read - 1] == '\n') {
+    buffer[read - 1] = '\0';
+  }
   buffer[read] = '\0';
 
   fclose(fp);
